@@ -42,3 +42,9 @@ On Linux/macOS, use the equivalent `source .venv/bin/activate` flow.
 Original project: https://github.com/bitwize-music-studio/claude-ai-music-skills
 
 The upstream project is CC0/Public Domain. This Codex adaptation keeps that license.
+
+---
+
+<!-- jedliuai-footer -->
+Maintained by [Jed Liu](https://jedliuai.com/) — rebuilding work, life and creativity with AI.<br />
+More tools and tutorials: [jedliuai.com](https://jedliuai.com/)
